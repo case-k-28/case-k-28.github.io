@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <!-- Empty inline icon: stops the browser fetching /favicon.ico, which
+         lives outside the artifact's routes and 404s. -->
+    <link rel="icon" href="data:," />
+    <title>勤怠管理（昭和クリーナー）</title>
+    <style>
+      :root {
+        --bg: #f4f6f5;
+        --surface: #ffffff;
+        --ink: #1c2420;
+        --muted: #5c6a63;
+        --accent: #14664a;
+        --accent-hover: #0f553d;
+        --accent-ink: #ffffff;
+        --border: #d9e0dc;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #14181a;
+          --surface: #1f2527;
+          --ink: #eef2f0;
+          --muted: #a7b3ad;
+          --accent: #2f9e6e;
+          --accent-hover: #35ad79;
+          --accent-ink: #ffffff;
+          --border: #39423f;
+        }
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; }
+      body {
+        font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      main {
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1.75rem;
+        padding: 2.5rem 1.25rem;
+        max-width: 34rem;
+        margin: 0 auto;
+        text-align: center;
+      }
+      h1 {
+        font-size: 1.75rem;
+        font-weight: 700;
+        margin: 0;
+        letter-spacing: 0.01em;
+      }
+      .lead {
+        font-size: 1.125rem;
+        margin: 0;
+        color: var(--ink);
+      }
+      .open-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        max-width: 22rem;
+        min-height: 4.5rem;
+        padding: 1rem 1.5rem;
+        border-radius: 0.9rem;
+        background: var(--accent);
+        color: var(--accent-ink);
+        font-size: 1.5rem;
+        font-weight: 700;
+        text-decoration: none;
+        box-shadow: 0 4px 14px rgba(20, 102, 74, 0.25);
+        transition: background 0.15s ease;
+      }
+      .open-btn:hover { background: var(--accent-hover); }
+      .open-btn:active { background: var(--accent-hover); }
+      .open-btn:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 3px;
+      }
+      .note {
+        font-size: 0.875rem;
+        color: var(--muted);
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>勤怠管理（昭和クリーナー）</h1>
+      <p class="lead">出勤・退勤の打刻は、下のボタンを押して勤怠管理を開いてください。</p>
+      <a class="open-btn" href="https://muse.ai/s/qin-dai-guan-li-xty6xrek90xrxxf/i7DRUWpgKu3tqOrZGfA-WX-mXzDjW6Hwd3wW-NJWIpQ">勤怠管理を開く</a>
+      <p class="note">このページをホーム画面に追加すると、次からここを経由して勤怠管理を開けます。</p>
+    </main>
+  </body>
+</html>
